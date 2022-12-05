@@ -9,4 +9,4 @@ Heidy Loikonen,
 Hanna Mia Sooman.
 
 ### Tööjaotus
-Üldiselt sattus tööjaotus jagunema üsna ühtlaselt ning kõik aitasid kaasa seal kus midagi teha oli vaja või kus ise tunti end kõige mugavamalt. 
+ Lehe ülesehitusega tegelesid rohkem Heidy ja Madis ning Hanna tegi rohkem muudatusi kus vaja ning tegeles rohkem sisu ja supportiga. Üldiselt sattus tööjaotus jagunema pigem ühtlaselt ning kõik aitasid kaasa seal kus midagi teha oli vaja või kus ise tunti end kõige mugavamalt. 
